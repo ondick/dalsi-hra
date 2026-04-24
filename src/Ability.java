@@ -1,11 +1,14 @@
 public abstract class Ability {
+    private String name;
 
-    // ✅ ZÁKLAD 1: vytvoř atribut name
+    public Ability(String name) {
+        this.name = name;
+    }
+    public abstract void use(Character user, Character target);
 
-    // ✅ ZÁKLAD 2: vytvoř konstruktor
+    public String getName() {
+        return name;
+    }
 
-    // ✅ ZÁKLAD 3: vytvoř abstraktní metodu:
-    // use(Character user, Character target)
 
-    // ✅ ZÁKLAD 4: vytvoř getter pro name
 }

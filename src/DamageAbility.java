@@ -1,4 +1,7 @@
 public abstract class DamageAbility extends Ability {
+    public DamageAbility(String name) {
+        super(name);
+    }
 
     // 🔹 ROZŠÍŘENÍ 1: přidej atribut damage
 
