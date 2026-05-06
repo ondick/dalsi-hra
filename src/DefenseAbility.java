@@ -5,7 +5,7 @@ public class DefenseAbility extends Ability {
 
     @Override
     public void use(Character user, Character target) {
-
+        System.out.println("brani se");
     }
 
     // 🔹 ROZŠÍŘENÍ 4: vytvoř konstruktor
